@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/static/css/main.9afb9349.css",
+    "main.js": "/static/js/main.8d85535a.js",
+    "static/js/787.dcc73137.chunk.js": "/static/js/787.dcc73137.chunk.js",
+    "static/media/client-doing-hair-cut-barber-shop-salon.jpg": "/static/media/client-doing-hair-cut-barber-shop-salon.d7d750f49354a3389192.jpg",
+    "static/media/barber-customer-giving-high-five.jpg": "/static/media/barber-customer-giving-high-five.316da486b28700e9f197.jpg",
+    "static/media/bootstrap-icons.woff": "/static/media/bootstrap-icons.e559bf06bc84fd9525e6.woff",
+    "static/media/vintage-chair-barbershop.jpg": "/static/media/vintage-chair-barbershop.053f34a866ea7fdea54e.jpg",
+    "static/media/bootstrap-icons.woff2": "/static/media/bootstrap-icons.ea98e12d2d58747f9fc5.woff2",
+    "index.html": "/index.html",
+    "main.9afb9349.css.map": "/static/css/main.9afb9349.css.map",
+    "main.8d85535a.js.map": "/static/js/main.8d85535a.js.map",
+    "787.dcc73137.chunk.js.map": "/static/js/787.dcc73137.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9afb9349.css",
+    "static/js/main.8d85535a.js"
+  ]
+}
